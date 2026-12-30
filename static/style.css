@@ -1,0 +1,28 @@
+:root{--bg:#faf9f7;--fg:#1c1a17;--muted:#6f6a61;--card:#fff;--line:#e7e2d9;--accent:#b3541e}
+[data-theme=dark]{--bg:#16140f;--fg:#ece7dd;--muted:#a39a8b;--card:#201d16;--line:#35301f;--accent:#e08a4c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;max-width:860px;
+margin:auto;padding:20px}header .logo{font-weight:700;color:var(--fg);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none}
+#theme{margin-left:18px;background:none;border:1px solid var(--line);border-radius:50%;
+width:32px;height:32px;color:var(--fg);cursor:pointer}
+main{max-width:860px;margin:auto;padding:0 20px 60px}
+.hero{padding:36px 0 10px}.hero h1{font-size:34px;margin:0 0 6px}.hero p{color:var(--muted)}
+#search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+background:var(--card);color:var(--fg);font-size:15px;margin-top:14px}
+.chips{margin:18px 0}.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);
+border-radius:999px;padding:5px 14px;margin:0 8px 8px 0;cursor:pointer}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+padding:20px 22px;margin-bottom:14px}.card h2{margin:4px 0 6px;font-size:20px}
+.card h2 a{color:var(--fg);text-decoration:none}.card p{color:var(--muted);margin:0}
+.meta{color:var(--muted);font-size:13px}
+.post h1{font-size:30px;line-height:1.35}.post img{max-width:100%;border-radius:10px}
+.post a{color:var(--accent)}pre{background:var(--card);border:1px solid var(--line);
+border-radius:10px;padding:14px;overflow:auto}code{font-family:ui-monospace,Consolas,monospace}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:2px 16px;color:var(--muted)}
+.postnav{display:flex;justify-content:space-between;gap:16px;margin-top:40px}
+.postnav a{color:var(--accent);text-decoration:none}
+footer{max-width:860px;margin:auto;padding:24px 20px;color:var(--muted);
+font-size:13px;border-top:1px solid var(--line)}
