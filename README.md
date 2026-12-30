@@ -19,3 +19,5 @@ python3 build.py
 
 在 `posts/` 新建 `slug.md`，文件头写 title/date/category/summary，正文 Markdown。
 图片放 `static/` 后用 `/文件名` 引用；小附件放 `downloads/`，大文件用 GitHub Releases 链接。
+
+线上地址：https://too-blog.toofeng.workers.dev
